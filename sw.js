@@ -1,4 +1,4 @@
-const CACHE='mes-courses-v2-3';
+const CACHE='mes-courses-v2-4';
 const SDK='https://www.gstatic.com/firebasejs/13.5.1/';
 const FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png',...['app','auth','firestore'].map(x=>SDK+'firebase-'+x+'.js')];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
